@@ -24,8 +24,6 @@ layout: default
     {{ content }}
   </div>
 
-  <div class="eof" aria-hidden="true">// EOF</div>
-
   {%- assign nav_idx = 0 -%}
   {%- for p in site.posts -%}
     {%- if p.url == page.url -%}{% assign nav_idx = forloop.index0 %}{% break %}{% endif -%}
