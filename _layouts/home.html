@@ -36,6 +36,7 @@ layout: default
             <span class="post-item-title">{{ post.title | escape }}</span>
           </a>
           <div class="post-item-meta">
+            <span class="post-item-date">{{ post.date | date: "%Y-%m-%d" }}</span>
             <span>{{ post.content | number_of_words | divided_by:201 }} min read</span>
             {%- if post.tags.size > 0 -%}
               <span class="tags">
